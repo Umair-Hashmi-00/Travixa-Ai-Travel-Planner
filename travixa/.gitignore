@@ -1,0 +1,44 @@
+# Environment
+.env
+*.env.local
+
+# Firebase configs (keep placeholders only, never commit real ones)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android
+android/.gradle/
+android/app/debug
+android/app/profile
+android/app/release
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace/xcshareddata/
+
+# Misc
+*.log
+.DS_Store
+coverage/

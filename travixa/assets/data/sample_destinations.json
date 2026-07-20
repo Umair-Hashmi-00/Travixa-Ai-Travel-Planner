@@ -1,0 +1,7 @@
+[
+  {"name": "Bali", "country": "Indonesia", "tags": ["Beach", "Culture", "Nature"]},
+  {"name": "Kyoto", "country": "Japan", "tags": ["History", "Food", "Art & Culture"]},
+  {"name": "Santorini", "country": "Greece", "tags": ["Beach", "Romance", "Nightlife"]},
+  {"name": "Machu Picchu", "country": "Peru", "tags": ["Adventure", "History", "Hidden Gems"]},
+  {"name": "Cape Town", "country": "South Africa", "tags": ["Nature", "Adventure", "Food"]}
+]
